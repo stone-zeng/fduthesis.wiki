@@ -1,39 +1,41 @@
-欢迎来到Wiki！这里列出了模板使用中的常见问题。
+# 欢迎 · Welcome · ようこそ
 
-如果你对LaTeX完全不熟悉，请先阅读[93分钟学会LaTeX](http://www.mohu.org/info/lshort-cn.pdf)。
+欢迎来到 Wiki！这里列出了模板使用中的常见问题。
+
+如果您不熟悉 LaTeX 的用法，请先阅读一些**靠谱的**入门材料，例如 [一份不太简短的 LaTeX2e 介绍](http://mirrors.ctan.org/info/lshort/chinese/lshort-zh-cn.pdf)。
 
 1. 安装
 
-   1. Mac
-   2. Linux
-   3. Windows
+   1. Windows
+   1. [macOS](https://github.com/stone-zeng/fduthesis/wiki/macOS)
+   1. Linux
 
-2. 编辑器设置
+1. 编辑器设置
 
-   1. TexStudio
-   2. VS Code自定义设置
+   1. TeXstudio
+   1. [Visual Studio Code](https://github.com/stone-zeng/fduthesis/wiki/VS-Code)
 
-3. 基本模板
+1. 基本模板
 
-   这里给出一个比较简单而全面的例子，可以作为Starter模板来用
+   这里给出一个比较简单而全面的例子，可以作为 Starter 模板来用
 
-4. 插图的奇淫技巧
+1. 插图的奇淫技巧
 
-5. 插表格的奇淫技巧
+1. 插表格的奇淫技巧
 
-6. 插入引用
+1. 插入引用
 
-7. 如何在正文之前插入一些页
+1. 如何在正文之前插入一些页
 
    1. 指导小组名单
-   2. 评审委员会
-   3. 自动生成符号表
-   4. 图索引、表索引
-   5. 中英文对照表
-   6. 其他
+   1. 评审委员会
+   1. 自动生成符号表
+   1. 图索引、表索引
+   1. 中英文对照表
+   1. 其他
 
-8. 如何在正文之后插入一些页
+1. 如何在正文之后插入一些页
 
    1. 攻读学位期间参与的项目
-   2. 攻读学位期间发表的文章
-   3. 致谢
+   1. 攻读学位期间发表的文章
+   1. 致谢

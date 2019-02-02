@@ -1,3 +1,5 @@
+# 编辑器配置 - Visual Studio Code
+
 有些人比较喜欢在TexStudio之类的“集成开发环境”中写东西。有些人则更喜欢在纯文本的环境中写。
 
 下面是VSCode的设置技巧。
