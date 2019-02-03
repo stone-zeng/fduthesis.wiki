@@ -7,13 +7,13 @@
 1. 安装
 
    1. Windows
-   1. [macOS](https://github.com/stone-zeng/fduthesis/wiki/macOS)
-   1. Linux
+   1. [macOS](https://github.com/stone-zeng/fduthesis/wiki/安装-Linux)
+   1. [Linux](https://github.com/stone-zeng/fduthesis/wiki/安装-macOS)
 
 1. 编辑器设置
 
-   1. TeXstudio
-   1. [Visual Studio Code](https://github.com/stone-zeng/fduthesis/wiki/VS-Code)
+   1. [TeXstudio](https://github.com/stone-zeng/fduthesis/wiki/编辑器设置-TeXstudio)
+   1. [Visual Studio Code](https://github.com/stone-zeng/fduthesis/wiki/编辑器设置-VS-Code)
 
 1. 基本模板
 
