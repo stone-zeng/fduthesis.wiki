@@ -22,7 +22,7 @@ brew cask install mactex
 
 如果没有安装Homebrew，请去 https://tug.org/mactex/mactex-download.html 下载MacTeX的安装包，并根据安装向导安装。
 
-安装完成后，告诉你一个好消息，MacTeX带的包非常全，你几乎不必再为“缺少包”而烦恼了。
+安装完成后，告诉你一个好消息，MacTeX带的包非常全，你几乎不必再为“缺少包”而烦恼了。同时，fduthesis也已经安装好了。
 
 ## 安装TeXStudio（可选）
 
@@ -43,3 +43,7 @@ brew cask install texstudio
 TeX各种包的作者都很勤快的。所以，刚刚安装过的包，可能不是最新的。如果你喜欢追新，那么可以按照下面的步骤将所有包升级到最新。
 
 打开「启动台-Tex Live Utility」，同意一个东西，稍等一会儿，就会看到一个“可更新”列表。右键，选择“更新所有软件包”，然后去喝杯茶/睡个觉吧！
+
+# 说明
+
+按照上述流程安装完毕，__fduthesis模板已经安装好了__，可以直接使用。不必再去看模板说明书里面的“安装”部分了。
