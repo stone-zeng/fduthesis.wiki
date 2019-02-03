@@ -7,8 +7,8 @@
 1. 安装
 
    1. Windows
-   1. [macOS](https://github.com/stone-zeng/fduthesis/wiki/安装-Linux)
-   1. [Linux](https://github.com/stone-zeng/fduthesis/wiki/安装-macOS)
+   1. [macOS](https://github.com/stone-zeng/fduthesis/wiki/安装-macOS)
+   1. [Linux](https://github.com/stone-zeng/fduthesis/wiki/安装-Linux)
 
 1. 编辑器设置
 
