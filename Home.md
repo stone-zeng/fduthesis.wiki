@@ -21,7 +21,7 @@
 
 1. 插图技巧
 
-1. 表格技巧
+1. [表格技巧](https://github.com/stone-zeng/fduthesis/wiki/表格技巧)
 
 1. 插入引用
 
