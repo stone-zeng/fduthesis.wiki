@@ -1,4 +1,4 @@
-# 编辑器配置 - Visual Studio Code
+# 编辑器设置 - Visual Studio Code
 
 有些人比较喜欢在TexStudio之类的“集成开发环境”中写东西。有些人则更喜欢在纯文本的环境中写。
 
@@ -120,10 +120,20 @@
 
 打开一个tex文件，左侧会出现TeX扩展面板。
 
+![](https://user-images.githubusercontent.com/7346324/52171382-0f322400-2797-11e9-88be-233160f143a4.png)
+
 在面板的上面半部分中找到「Build LaTeX Project」，双击它；或者展开它并选择下面的「Recipe： XXX Chain」，即可编译。
 
 如果编译失败，可以点击屏幕最下方的“错误/警告/提示”按钮查看详情。
 
+![](https://user-images.githubusercontent.com/7346324/52171392-41dc1c80-2797-11e9-80d1-69000c3dd3b5.png)
+
 # 自动格式化
 
-我们当然希望能将LaTeX自动格式化为比较好看的样式。但是需要提醒你的是，MacTeX自带的格式化工具稍微有些问题，需要安装一些Perl的依赖，可以看 https://github.com/James-Yu/LaTeX-Workshop/issues/725#issuecomment-411304030 。如果是Mojave，有一个依赖（好像是homedir）安装会失败，从而导致不能用。——世上无难事，只要肯放弃。
+我们当然希望能将LaTeX自动格式化为比较好看的样式。
+
+但是需要提醒你的是，MacTeX自带的格式化工具稍微有些问题，需要安装一些Perl的依赖，可以看 https://github.com/James-Yu/LaTeX-Workshop/issues/725#issuecomment-411304030 。
+
+如果是Mojave，有一个依赖（好像是homedir）安装会失败，从而导致不能用。
+
+——世上无难事，只要肯放弃。
