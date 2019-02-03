@@ -15,13 +15,13 @@
    1. [TeXstudio](https://github.com/stone-zeng/fduthesis/wiki/编辑器设置-TeXstudio)
    1. [Visual Studio Code](https://github.com/stone-zeng/fduthesis/wiki/编辑器设置-VS-Code)
 
-1. 基本模板
+1. [基本模板](https://github.com/stone-zeng/fduthesis/wiki/基本模板)
 
-   这里给出一个比较简单而全面的例子，可以作为 Starter 模板来用
+   这里给出一个比较简单的例子，可以作为 Starter 模板来用
 
-1. 插图的奇淫技巧
+1. 插图技巧
 
-1. 插表格的奇淫技巧
+1. 表格技巧
 
 1. 插入引用
 
