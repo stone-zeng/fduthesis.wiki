@@ -29,9 +29,8 @@
 
    1. 指导小组名单
    1. 评审委员会
-   1. 自动生成符号表
    1. 图索引、表索引
-   1. [术语表/中英文对照表](https://github.com/stone-zeng/fduthesis/wiki/插入术语表)
+   1. 自动生成[术语表/符号表/中英文对照表](https://github.com/stone-zeng/fduthesis/wiki/插入术语表)
    1. 其他
 
 1. 如何在正文之后插入一些页
