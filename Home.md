@@ -10,6 +10,8 @@
    1. [macOS](https://github.com/stone-zeng/fduthesis/wiki/安装#macOS)
    1. [Linux](https://github.com/stone-zeng/fduthesis/wiki/安装#Linux)
 
+1. [解决字体问题](https://github.com/stone-zeng/fduthesis/wiki/解决字体问题)
+
 1. 编辑器设置
 
    1. [TeXstudio](https://github.com/stone-zeng/fduthesis/wiki/编辑器设置#TeXstudio)
