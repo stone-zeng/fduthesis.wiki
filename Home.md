@@ -25,16 +25,9 @@
 
 1. 插入引用
 
-1. 如何在正文之前插入一些页
+1. [如何在正文之前插入一些页](https://github.com/stone-zeng/fduthesis/wiki/正文之前或之后插入自定义页)
 
-   1. 指导小组名单
-   1. 评审委员会
    1. 图索引、表索引
    1. 自动生成[术语表/符号表/中英文对照表](https://github.com/stone-zeng/fduthesis/wiki/插入术语表)
-   1. 其他
 
-1. 如何在正文之后插入一些页
-
-   1. 攻读学位期间参与的项目
-   1. 攻读学位期间发表的文章
-   1. 致谢
+1. [如何在正文之后插入一些页](https://github.com/stone-zeng/fduthesis/wiki/正文之前或之后插入自定义页)
