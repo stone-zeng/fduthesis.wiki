@@ -4,11 +4,7 @@
 
 如果您不熟悉 LaTeX 的用法，请先阅读一些**靠谱的**入门材料，例如 [一份不太简短的 LaTeX2e 介绍](http://mirrors.ctan.org/info/lshort/chinese/lshort-zh-cn.pdf)。
 
-1. 安装
-
-   1. Windows
-   1. [macOS](https://github.com/stone-zeng/fduthesis/wiki/安装#macOS)
-   1. [Linux](https://github.com/stone-zeng/fduthesis/wiki/安装#Linux)
+1. [安装](https://github.com/stone-zeng/fduthesis/wiki/安装)
 
 1. [解决字体问题](https://github.com/stone-zeng/fduthesis/wiki/解决字体问题)
 
