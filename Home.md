@@ -25,7 +25,7 @@
 
 1. [表格技巧](https://github.com/stone-zeng/fduthesis/wiki/表格技巧)
 
-1. 插入引用
+1. [插入引用和参考文献](https://github.com/stone-zeng/fduthesis/wiki/插入引用和参考文献)
 
 1. [如何在正文前后插入一些页](https://github.com/stone-zeng/fduthesis/wiki/正文之前或之后插入自定义页)
 
