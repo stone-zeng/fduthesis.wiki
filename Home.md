@@ -23,6 +23,9 @@
 
 1. 插图技巧
 
+    + 基础版：[LaTeX 插图与绘图简介](https://ddswhu.me/resource/LaTeX/graphic_tutorial_2015.pdf) 
+    + 进阶版：[LaTeX 2ε 插图指南](http://math.ecnu.edu.cn/~jypan/Teaching/Latex/docs/Graphics3.pdf)
+
 1. [表格技巧](https://github.com/stone-zeng/fduthesis/wiki/表格技巧)
 
 1. [插入引用和参考文献](https://github.com/stone-zeng/fduthesis/wiki/插入引用和参考文献)
