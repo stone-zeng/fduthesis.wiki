@@ -26,6 +26,8 @@
    1. 图索引、表索引
    1. 自动生成[术语表/符号表/中英文对照表](https://github.com/stone-zeng/fduthesis/wiki/插入术语表)
 
+1. [如何通过图书馆格式审查](https://github.com/stone-zeng/fduthesis/wiki/如何通过图书馆审查)
+
 <!-- 1. 插图技巧
     - 基础版：[LaTeX 插图与绘图简介](https://ddswhu.me/resource/LaTeX/graphic_tutorial_2015.pdf) 
     - 进阶版：[LaTeX 2ε 插图指南](http://math.ecnu.edu.cn/~jypan/Teaching/Latex/docs/Graphics3.pdf) -->
